@@ -1,0 +1,4 @@
+- [ ] Every comment (Argument) made by the participants will be marked chronologically.
+- [ ] Participants will have the option of: writing a following comment or directly replying to a previous comment as a rebuttal    
+- [ ] Debaters can vote to extend the debate time
+- [ ] Renew a closed debate
